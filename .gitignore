@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Kept locally for reference only
+legacy code/
+
+# Per-PC state of the UI
+session.json
+session.json.tmp
+session.broken.json
+logs/

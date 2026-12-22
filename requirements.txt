@@ -1,0 +1,7 @@
+# Runtime
+pyvisa>=1.13      # VISA instruments (also needs NI-VISA installed)
+pyserial>=3.5     # COM-port input for the relay UI
+PyQt5>=5.15       # the user interface
+
+# Development
+pytest>=7
