@@ -44,7 +44,7 @@ Step by step, for the line `RF_RIGOL:FREQ 352.288MHz`:
 ## Folder layout
 
 ```
-Magic cable.bat           Double-click to start the UI (set PYTHON_FOLDER inside it)
+Magic cable.bat           Double-click to start the UI (finds conda itself, or set PYTHON_FOLDER inside it)
 magic_cable.py            Starts the UI: app icon, splash screen, main window
 assets/
   MagicUSBCable2.ico      The app icon
@@ -80,7 +80,7 @@ pip install -r requirements.txt
 
 ## Using the UI
 
-**Double-click `Magic cable.bat`.** It starts the UI with the Python set on its `PYTHON_FOLDER` line, which defaults to Anaconda in `%LOCALAPPDATA%\anaconda3`. On a PC where Python is somewhere else, open the file in a text editor and change that one line; it can also point to a conda environment.
+**Double-click `Magic cable.bat`.** It finds Anaconda, Miniconda or Miniforge by itself: first a `conda` on PATH, then the usual install folders (`anaconda3`, `miniconda3` or `miniforge3` in your user folder, `%LOCALAPPDATA%`, `C:\ProgramData` or `C:\`). To use a different Python or a conda environment, open the file in a text editor and set its `PYTHON_FOLDER` line, e.g. `set "PYTHON_FOLDER=D:\anaconda3"`.
 
 The UI runs without a console window: the launcher's window closes at once, a splash screen shows while the UI starts, and then the main window opens. Messages are shown in the UI's consoles and kept in the `logs` folder. If the UI can't start, a message box says why and names the log file. If Python itself can't be found, the launcher's window stays open with a message.
 
